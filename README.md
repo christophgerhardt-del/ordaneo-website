@@ -19,8 +19,8 @@ Getränkehandel, Fachhandel), Sicherheit, Einführung, Fragen, Impressum, Datens
 | `index.html` | Startseite: Hero mit Geräte-Bild, Zahlen, Funktionen (Karten → Funktionsseiten), Was Ordaneo besonders macht, Ablauf (Belegkette), Lager, Touren, Kasse, Rechnung, Apps, Außerdem an Bord, Zugriff und Betrieb (dunkles Band), Branchen, Einführung, Häufige Fragen, Kontakt |
 | `funktionen/` | Übersicht aller Funktionen und je Funktion ein Ordner mit `index.html` (Seitenliste in `tools/seiten.cjs`, Stand in `plan/VORLAGE.md`) |
 | `branchen/`, `sicherheit/`, `einfuehrung/`, `fragen/` | weitere Unterseiten: Branchen mit Getränke- und Fachhandel, Sicherheit und Betrieb, Einführung, alle häufigen Fragen |
-| `impressum.html` | Gerüst mit markierten Platzhaltern (`<span class="ph">[… – Angabe folgt]</span>`) |
-| `datenschutz.html` | Entwurf für eine statische Seite ohne Cookies und Tracking, Hosting GitHub Pages |
+| `impressum.html` | Impressum für Website, Demo und Ordaneo-App (Stand 03.12.2026) |
+| `datenschutz.html` | Datenschutzhinweise für Website, E-Mail, Demo und Ordaneo-App (iOS/Android) mit Abschnitt „Konto löschen“ (`#konto-loeschen`, Lösch-URL für Google Play) – Stand 03.12.2026 |
 | `404.html` | Fehlerseite; GitHub Pages liefert sie unter jeder unbekannten Adresse aus, deshalb Pfade ab `/` |
 | `assets/site.css` | Grundstile, Kopf mit Ausklappmenüs, Fußzeile, Bausteine der Startseite; Farben als Variablen nach der Palette von presio.eu (nur hell) |
 | `assets/seiten.css` | Bausteine der Unterseiten (Hero mit Brotkrume, „Auf einen Blick“, Häkchen-Liste, „Das ist besonders“, Stand-Kasten, „Passt dazu“ …) |
@@ -171,15 +171,13 @@ DMARC-Einträge des Mail-Anbieters diese Vorlage.
 
 ## Offene Punkte
 
-- **Impressum und Datenschutz:** Anbieter ist die Presio UG (haftungsbeschränkt), Hohenzollernstr. 7,
-  80801 München (Angaben wie im Impressum von presio.eu). Vertretung und Verantwortlicher nach MStV wie im Impressum von presio.eu (Christoph Gerhardt). Seit 22.10.2026 eingetragen:
-  Registereintrag (Amtsgericht München, HRB 317500) und Vertretung durch den Geschäftsführer; die USt-IdNr. folgt nach
-  der steuerlichen Erfassung. Seit 21.10.2026 eingetragen: Telefon
-  (Vertrieb, wie auf presio.eu), Aufsichtsbehörde (BayLDA), Grundlage der Übermittlung an GitHub (Data Privacy
-  Framework), Speicherdauer beim Hoster. Noch offen: Postfach-Anbieter, Datenschutzbeauftragte(r), Hinweise der
-  Anwendung; alles rechtlich prüfen lassen; dann die Hinweise „Entwurf – vor Veröffentlichung prüfen“ entfernen.
-- **Postfach `kontakt@ordaneo.de` muss noch eingerichtet werden** (MX und SPF/DKIM/DMARC bei Squarespace). Bis dahin
-  laufen E-Mail-Links ins Leere (Stand 21.10.2026: kein MX, SPF `-all`, DMARC `reject`).
+- **Impressum und Datenschutz:** Seit 03.12.2026 (Zweig `rechtstexte-app`) ohne Entwurfs-Hinweis und ohne Platzhalter;
+  die Datenschutzhinweise beschreiben auch die Ordaneo-App (Berechtigungen, Standort während Touren, Push, KI-Assistent,
+  Karten, Konto löschen). Angaben aus dem Code der App (`warenwirtschaft`, Zweig `chore/ordaneo-app-1.1.0`) und
+  `~/Ordaneo-Store/2026-12-1.0.0/datenschutz-angaben.md`. Ändert sich die App (Daten, Dienste, Fristen), beide Seiten
+  mitziehen. Bewusst nicht auf der Seite: Telefonnummer (Freigabe Christoph offen), Datenschutzbeauftragte(r).
+- **Postfach `kontakt@ordaneo.de`:** Stand 03.12.2026 zeigt der MX-Eintrag auf Fastmail (`messagingengine.com`),
+  SPF `?all`, DMARC `p=none`. Die Datenschutzhinweise nennen Fastmail als Anbieter des Postfachs.
 - **Kasse:** bis zur Abstimmung mit der Steuerkanzlei (§ 146a Abs. 1 Satz 5 AO) als „Echtbetrieb in Vorbereitung“
   geführt – Kassenseite (Hero, Beschreibung), Startseite (Karte, Abschnitt) und Funktionsübersicht. Nach der Freigabe
   den Commit „Kasse bis zur Abstimmung …“ mit `git revert` zurücknehmen.
